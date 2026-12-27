@@ -1,0 +1,122 @@
+[
+  {
+    "customer_id": "C01",
+    "customer_name": "Asha Verma",
+    "phone": "+91-9000000001",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "1",
+    "outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "free_text": "AC is not cooling at all. Address near City Mall, opposite the metro gate. 9 baje theek hai.",
+    "recorded_at": "2026-12-26T16:18:09.889051+00:00"
+  },
+  {
+    "customer_id": "C02",
+    "customer_name": "Rohan Mehta",
+    "phone": "+91-9000000002",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "1",
+    "outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "free_text": "Fridge mein thanda nahi ho raha, paani bhi tapak raha hai. Ghar school ke paas hai. Subah 11 baje aa jaiye.",
+    "recorded_at": "2026-12-26T16:18:09.890148+00:00"
+  },
+  {
+    "customer_id": "C03",
+    "customer_name": "Priya Nair",
+    "phone": "+91-9000000003",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "2",
+    "outcome": "cancel",
+    "agent_reply": "Your visit is cancelled. You can rebook anytime. Aapki visit cancel kar di gayi hai.",
+    "free_text": "Sorry, I have to cancel tomorrow, we are travelling.",
+    "recorded_at": "2026-12-26T16:18:09.890549+00:00"
+  },
+  {
+    "customer_id": "C04",
+    "customer_name": "Karan Malhotra",
+    "phone": "+91-9000000004",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "3",
+    "outcome": "reschedule",
+    "agent_reply": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain.",
+    "free_text": "Washing machine is making a loud noise. Please come at 3 baje instead. Landmark: near Green Park gate.",
+    "recorded_at": "2026-12-26T16:18:09.891317+00:00"
+  },
+  {
+    "customer_id": "C05",
+    "customer_name": "Sunita Devi",
+    "phone": "+91-9000000005",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "1",
+    "outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "free_text": "Geyser se jalne ki smell aa rahi hai, bahut urgent hai. Mandir ke saamne wala ghar hai.",
+    "recorded_at": "2026-12-26T16:18:09.891463+00:00"
+  },
+  {
+    "customer_id": "C06",
+    "customer_name": "Vikram Rao",
+    "phone": "+91-9000000006",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": null,
+    "outcome": "no_answer",
+    "agent_reply": "",
+    "free_text": "",
+    "recorded_at": "2026-12-26T16:18:09.891663+00:00"
+  },
+  {
+    "customer_id": "C07",
+    "customer_name": "Neha Gupta",
+    "phone": "+91-9000000007",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "7",
+    "outcome": "invalid_key",
+    "agent_reply": "Sorry, that is not a valid option. Please press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "free_text": "",
+    "recorded_at": "2026-12-26T16:18:09.891708+00:00"
+  },
+  {
+    "customer_id": "C08",
+    "customer_name": "Arjun Singh",
+    "phone": "+91-9000000008",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "1",
+    "outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "free_text": "फ्रिज चालू नहीं हो रहा है। घर बस स्टॉप के पास है। दोपहर 1 बजे ठीक रहेगा। धन्यवाद।",
+    "recorded_at": "2026-12-26T16:18:09.891760+00:00"
+  },
+  {
+    "customer_id": "C09",
+    "customer_name": "Meera Joshi",
+    "phone": "+91-9000000009",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "3",
+    "outcome": "reschedule",
+    "agent_reply": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain.",
+    "free_text": "Microwave spark kar raha hai. Come sometime after lunch, maybe. Ghar hospital ke peeche hai.",
+    "recorded_at": "2026-12-26T16:18:09.892103+00:00"
+  },
+  {
+    "customer_id": "C10",
+    "customer_name": "Sanjay Patil",
+    "phone": "+91-9000000010",
+    "prompt_en": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "prompt_hi": "Namaste, main Shramii home services se bol raha hoon. Kal aapki appliance repair visit hai. Confirm karne ke liye 1 dabaiye, cancel ke liye 2, aur reschedule ke liye 3 dabaiye.",
+    "keypress": "1",
+    "outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "free_text": "AC leaking water. Near railway station. 1 baje confirm. Aur batao, visit fee kitni hai?",
+    "recorded_at": "2026-12-26T16:18:09.892250+00:00"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": "C05",
+    "customer_name": "Sunita Devi",
+    "reason": "Urgent: burning smell reported; human to call immediately.",
+    "priority": "high"
+  },
+  {
+    "customer_id": "C06",
+    "customer_name": "Vikram Rao",
+    "reason": "No answer on confirmation call; human to retry, slot released to waitlist.",
+    "priority": "normal"
+  },
+  {
+    "customer_id": "C07",
+    "customer_name": "Neha Gupta",
+    "reason": "Pressed invalid key '7'; human to call and confirm manually.",
+    "priority": "normal"
+  },
+  {
+    "customer_id": "C09",
+    "customer_name": "Meera Joshi",
+    "reason": "Urgent: sparking reported; human to call immediately.",
+    "priority": "high"
+  }
+]

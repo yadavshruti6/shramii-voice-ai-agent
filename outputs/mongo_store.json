@@ -1,0 +1,450 @@
+[
+  {
+    "_id": "call-C01-2026-12-27",
+    "customer_id": "C01",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=1] AC is not cooling at all. Address near City Mall, opposite the metro gate. 9 baje theek hai."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+      }
+    ],
+    "extracted": {
+      "appliance": "ac",
+      "problem": "not cooling",
+      "landmark": "near City Mall",
+      "preferred_slot": "09:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "positive",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "confirm",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T1",
+        "technician_name": "Ravi Kumar",
+        "slot": "09:00",
+        "customer_id": "C01",
+        "customer_name": "Asha Verma",
+        "appliance": "ac",
+        "source": "confirm",
+        "reason": "Customer confirmed; booked 09:00 with Ravi Kumar."
+      },
+      "human_handoff": false,
+      "reason": "Customer confirmed; booked 09:00 with Ravi Kumar."
+    }
+  },
+  {
+    "_id": "call-C02-2026-12-27",
+    "customer_id": "C02",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=1] Fridge mein thanda nahi ho raha, paani bhi tapak raha hai. Ghar school ke paas hai. Subah 11 baje aa jaiye."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+      }
+    ],
+    "extracted": {
+      "appliance": "fridge",
+      "problem": "not cooling",
+      "landmark": "Ghar school ke paas",
+      "preferred_slot": "11:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "confirm",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T1",
+        "technician_name": "Ravi Kumar",
+        "slot": "11:00",
+        "customer_id": "C02",
+        "customer_name": "Rohan Mehta",
+        "appliance": "fridge",
+        "source": "confirm",
+        "reason": "Customer confirmed; booked 11:00 with Ravi Kumar."
+      },
+      "human_handoff": false,
+      "reason": "Customer confirmed; booked 11:00 with Ravi Kumar."
+    }
+  },
+  {
+    "_id": "call-C03-2026-12-27",
+    "customer_id": "C03",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=2] Sorry, I have to cancel tomorrow, we are travelling."
+      },
+      {
+        "speaker": "agent",
+        "text": "Your visit is cancelled. You can rebook anytime. Aapki visit cancel kar di gayi hai."
+      }
+    ],
+    "extracted": {
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "normal",
+      "sentiment": "negative",
+      "intent_override": "cancel",
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "cancel",
+      "booked": null,
+      "human_handoff": false,
+      "reason": "Customer cancelled; slot freed for the waiting list."
+    }
+  },
+  {
+    "_id": "call-C04-2026-12-27",
+    "customer_id": "C04",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=3] Washing machine is making a loud noise. Please come at 3 baje instead. Landmark: near Green Park gate."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain."
+      }
+    ],
+    "extracted": {
+      "appliance": "washing_machine",
+      "problem": "loud noise",
+      "landmark": "near Green Park gate",
+      "preferred_slot": "15:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "reschedule",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T2",
+        "technician_name": "Imran Sheikh",
+        "slot": "15:00",
+        "customer_id": "C04",
+        "customer_name": "Karan Malhotra",
+        "appliance": "washing_machine",
+        "source": "reschedule",
+        "reason": "Customer rescheduled; booked 15:00 with Imran Sheikh."
+      },
+      "human_handoff": false,
+      "reason": "Customer rescheduled; booked 15:00 with Imran Sheikh."
+    }
+  },
+  {
+    "_id": "call-C05-2026-12-27",
+    "customer_id": "C05",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=1] Geyser se jalne ki smell aa rahi hai, bahut urgent hai. Mandir ke saamne wala ghar hai."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+      },
+      {
+        "speaker": "system",
+        "text": "HANDOFF TO HUMAN: Urgent problem (burning smell); human to call now. Safety advice: switch off the appliance."
+      }
+    ],
+    "extracted": {
+      "appliance": "geyser",
+      "problem": "burning smell",
+      "landmark": "Mandir ke saamne",
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "high",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "confirm",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T2",
+        "technician_name": "Imran Sheikh",
+        "slot": "13:00",
+        "customer_id": "C05",
+        "customer_name": "Sunita Devi",
+        "appliance": "geyser",
+        "source": "urgent_reserved",
+        "reason": "Urgent problem reported; slot reserved, human to prioritise."
+      },
+      "human_handoff": true,
+      "reason": "Urgent: burning smell reported; human to call immediately."
+    }
+  },
+  {
+    "_id": "call-C06-2026-12-27",
+    "customer_id": "C06",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=None]"
+      },
+      {
+        "speaker": "agent",
+        "text": ""
+      },
+      {
+        "speaker": "system",
+        "text": "HANDOFF TO HUMAN: No answer; human to retry the call."
+      }
+    ],
+    "extracted": null,
+    "rag": null,
+    "decision": {
+      "call_outcome": "no_answer",
+      "booked": null,
+      "human_handoff": true,
+      "reason": "No answer on confirmation call; human to retry, slot released to waitlist."
+    }
+  },
+  {
+    "_id": "call-C07-2026-12-27",
+    "customer_id": "C07",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=7]"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sorry, that is not a valid option. Please press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "system",
+        "text": "HANDOFF TO HUMAN: Invalid key '7'; human to confirm manually."
+      }
+    ],
+    "extracted": null,
+    "rag": null,
+    "decision": {
+      "call_outcome": "invalid_key",
+      "booked": null,
+      "human_handoff": true,
+      "reason": "Pressed invalid key '7'; human to call and confirm manually."
+    }
+  },
+  {
+    "_id": "call-C08-2026-12-27",
+    "customer_id": "C08",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=1] फ्रिज चालू नहीं हो रहा है। घर बस स्टॉप के पास है। दोपहर 1 बजे ठीक रहेगा। धन्यवाद।"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+      }
+    ],
+    "extracted": {
+      "appliance": "fridge",
+      "problem": "not starting",
+      "landmark": "घर बस स्टॉप के पास",
+      "preferred_slot": "13:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "positive",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "confirm",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T3",
+        "technician_name": "Deepak Singh",
+        "slot": "13:00",
+        "customer_id": "C08",
+        "customer_name": "Arjun Singh",
+        "appliance": "fridge",
+        "source": "confirm",
+        "reason": "Customer confirmed; booked 13:00 with Deepak Singh."
+      },
+      "human_handoff": false,
+      "reason": "Customer confirmed; booked 13:00 with Deepak Singh."
+    }
+  },
+  {
+    "_id": "call-C09-2026-12-27",
+    "customer_id": "C09",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=3] Microwave spark kar raha hai. Come sometime after lunch, maybe. Ghar hospital ke peeche hai."
+      },
+      {
+        "speaker": "agent",
+        "text": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain."
+      },
+      {
+        "speaker": "system",
+        "text": "HANDOFF TO HUMAN: Urgent problem (sparking); human to call now. Safety advice: switch off the appliance."
+      }
+    ],
+    "extracted": {
+      "appliance": "microwave",
+      "problem": "sparking",
+      "landmark": "Ghar hospital ke peeche",
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "high",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "decision": {
+      "call_outcome": "reschedule",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T2",
+        "technician_name": "Imran Sheikh",
+        "slot": "17:00",
+        "customer_id": "C09",
+        "customer_name": "Meera Joshi",
+        "appliance": "microwave",
+        "source": "urgent_reserved",
+        "reason": "Urgent problem reported; slot reserved, human to prioritise."
+      },
+      "human_handoff": true,
+      "reason": "Urgent: sparking reported; human to call immediately."
+    }
+  },
+  {
+    "_id": "call-C10-2026-12-27",
+    "customer_id": "C10",
+    "visit_date": "2026-12-27",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+      },
+      {
+        "speaker": "customer",
+        "text": "[keypress=1] AC leaking water. Near railway station. 1 baje confirm. Aur batao, visit fee kitni hai?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+      },
+      {
+        "speaker": "agent",
+        "text": "The visit fee and inspection charge is Rs 299. The visit fee is adjusted in the final bill if you get the repair done with us. Visit fee kitni hai: 299 rupaye, repair karane par bill mein adjust ho jati hai."
+      }
+    ],
+    "extracted": {
+      "appliance": "ac",
+      "problem": "leaking water",
+      "landmark": "Near railway station",
+      "preferred_slot": "13:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": "aur batao, visit fee kitni hai?"
+    },
+    "rag": {
+      "known": true,
+      "human_handoff": false,
+      "answer": "The visit fee and inspection charge is Rs 299. The visit fee is adjusted in the final bill if you get the repair done with us. Visit fee kitni hai: 299 rupaye, repair karane par bill mein adjust ho jati hai.",
+      "sources": [
+        "faq-visit-fee"
+      ],
+      "reason": "Answered from faq-visit-fee (cosine 0.48)"
+    },
+    "decision": {
+      "call_outcome": "confirm",
+      "booked": {
+        "visit_date": "2026-12-27",
+        "technician_id": "T1",
+        "technician_name": "Ravi Kumar",
+        "slot": "13:00",
+        "customer_id": "C10",
+        "customer_name": "Sanjay Patil",
+        "appliance": "ac",
+        "source": "confirm",
+        "reason": "Customer confirmed; booked 13:00 with Ravi Kumar."
+      },
+      "human_handoff": false,
+      "reason": "Customer confirmed; booked 13:00 with Ravi Kumar."
+    }
+  }
+]

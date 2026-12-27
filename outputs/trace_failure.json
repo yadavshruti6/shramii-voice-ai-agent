@@ -1,0 +1,70 @@
+{
+  "id": "71aaa0c6-b2c4-4c7f-b930-4bea09cfaac4",
+  "name": "visit-confirmation-C07",
+  "run_type": "chain",
+  "inputs": {
+    "customer_id": "C07",
+    "keypress": "7",
+    "free_text": ""
+  },
+  "outputs": {
+    "outcome": "invalid_key",
+    "human_handoff": true
+  },
+  "error": "Invalid keypress '7': confirmation could not be completed, routed to human handoff",
+  "start_time": "2026-12-26T16:18:09.891702+00:00",
+  "end_time": "2026-12-26T16:18:09.891738+00:00",
+  "latency_ms": 0.04,
+  "tags": [
+    "shramii",
+    "voice-ai",
+    "simulation"
+  ],
+  "child_runs": [
+    {
+      "id": "bc6a3d23-13cd-4a0d-be3a-2b0e61a2754b",
+      "name": "calling_agent",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C07"
+      },
+      "outputs": {
+        "route": null,
+        "human_handoff": false
+      },
+      "error": null,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "340e82e5-dd30-4036-a5ba-e39744a8a594",
+      "name": "decision_agent",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C07"
+      },
+      "outputs": {
+        "route": "invalid_key",
+        "human_handoff": true
+      },
+      "error": null,
+      "latency_ms": 0.0
+    },
+    {
+      "id": "13dc7369-e5e9-443e-bad2-0467538ac6cd",
+      "name": "human_handoff",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C07"
+      },
+      "outputs": {
+        "route": "invalid_key",
+        "human_handoff": true
+      },
+      "error": null,
+      "latency_ms": 0.0
+    }
+  ],
+  "metadata": {
+    "source": "local TraceRecorder (LangSmith-style shape, not a LangSmith cloud trace)"
+  }
+}

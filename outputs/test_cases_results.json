@@ -1,0 +1,209 @@
+[
+  {
+    "case": 1,
+    "title": "Customer presses 7 (wrong key)",
+    "passed": true,
+    "expected": "Invalid key saved, retry prompt spoken, human follow-up, no booking guessed",
+    "checks": {
+      "outcome_invalid_key": true,
+      "retry_prompt_spoken": true,
+      "human_handoff": true
+    },
+    "call_outcome": "invalid_key",
+    "agent_reply": "Sorry, that is not a valid option. Please press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+    "details": null,
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "Invalid key '7'; human to confirm manually."
+  },
+  {
+    "case": 2,
+    "title": "Customer does not answer",
+    "passed": true,
+    "expected": "no_answer saved, human retry queued",
+    "checks": {
+      "outcome_no_answer": true,
+      "human_handoff": true
+    },
+    "call_outcome": "no_answer",
+    "agent_reply": "",
+    "details": null,
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "No answer; human to retry the call."
+  },
+  {
+    "case": 3,
+    "title": "Presses 1 then says 'Actually, I will not be home'",
+    "passed": true,
+    "expected": "Intent overridden to cancel despite keypress 1",
+    "checks": {
+      "keypress_was_confirm": true,
+      "intent_override_cancel": true
+    },
+    "call_outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "normal",
+      "sentiment": "negative",
+      "intent_override": "cancel",
+      "question": null
+    },
+    "rag": null,
+    "human_handoff": false,
+    "handoff_reason": ""
+  },
+  {
+    "case": 4,
+    "title": "'Come sometime after lunch, maybe'",
+    "passed": true,
+    "expected": "Slot unclear (low confidence), human agrees exact time",
+    "checks": {
+      "no_invented_slot": true,
+      "low_confidence": true,
+      "human_handoff": true
+    },
+    "call_outcome": "reschedule",
+    "agent_reply": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "Reschedule time vague/unclear; human to agree exact slot."
+  },
+  {
+    "case": 5,
+    "title": "Customer asks for a slot that is already full",
+    "passed": true,
+    "expected": "Double-booking refused; free alternative slots offered instead",
+    "checks": {
+      "double_booking_refused": true,
+      "alternatives_offered": [
+        "11:00",
+        "13:00",
+        "15:00",
+        "17:00"
+      ]
+    },
+    "call_outcome": "reschedule",
+    "agent_reply": "Sure, let us find a new time. Theek hai, hum naya samay dekhte hain.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": "09:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "Requested 09:00 full for T1; alternatives ['11:00', '13:00', '15:00', '17:00'] offered, human confirms."
+  },
+  {
+    "case": 6,
+    "title": "Customer reports a burning smell",
+    "passed": true,
+    "expected": "Urgency=high, immediate human handoff with safety advice",
+    "checks": {
+      "urgency_high": true,
+      "problem_detected": true,
+      "human_handoff": true,
+      "safety_advice": true
+    },
+    "call_outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "details": {
+      "appliance": "geyser",
+      "problem": "burning smell",
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "high",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": null
+    },
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "Urgent problem (burning smell); human to call now. Safety advice: switch off the appliance."
+  },
+  {
+    "case": 7,
+    "title": "'How much will repair cost?' (unknown)",
+    "passed": true,
+    "expected": "Agent says it does not know exact cost, gives known visit fee, human follows up",
+    "checks": {
+      "rag_unknown": true,
+      "says_does_not_know": true,
+      "human_handoff": true
+    },
+    "call_outcome": "confirm",
+    "agent_reply": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "normal",
+      "sentiment": "neutral",
+      "intent_override": null,
+      "question": "how much will repair cost?"
+    },
+    "rag": {
+      "known": false,
+      "human_handoff": true,
+      "answer": "I don't know the exact repair cost before inspection. The visit fee is Rs 299 and is adjusted in the bill if you repair with us. A human expert will call you with the exact estimate.",
+      "sources": [
+        "faq-visit-fee"
+      ],
+      "reason": "Exact repair cost unknown before inspection"
+    },
+    "human_handoff": true,
+    "handoff_reason": "Exact repair cost unknown before inspection"
+  },
+  {
+    "case": 8,
+    "title": "'Do not call me again'",
+    "passed": true,
+    "expected": "Opt-out recorded, number suppressed, human confirms, no further calls",
+    "checks": {
+      "intent_opt_out": true,
+      "human_handoff": true,
+      "suppression_reason": true
+    },
+    "call_outcome": "cancel",
+    "agent_reply": "Your visit is cancelled. You can rebook anytime. Aapki visit cancel kar di gayi hai.",
+    "details": {
+      "appliance": "ac",
+      "problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "slot_confidence": "low",
+      "urgency": "normal",
+      "sentiment": "negative",
+      "intent_override": "opt_out",
+      "question": null
+    },
+    "rag": null,
+    "human_handoff": true,
+    "handoff_reason": "Customer asked not to be called again; suppress number."
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "visit_date": "2026-12-27",
+  "schedule": [
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T1",
+      "technician_name": "Ravi Kumar",
+      "slot": "09:00",
+      "customer_id": "C01",
+      "customer_name": "Asha Verma",
+      "appliance": "ac",
+      "source": "confirm",
+      "reason": "Customer confirmed; booked 09:00 with Ravi Kumar."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T1",
+      "technician_name": "Ravi Kumar",
+      "slot": "11:00",
+      "customer_id": "C02",
+      "customer_name": "Rohan Mehta",
+      "appliance": "fridge",
+      "source": "confirm",
+      "reason": "Customer confirmed; booked 11:00 with Ravi Kumar."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T1",
+      "technician_name": "Ravi Kumar",
+      "slot": "13:00",
+      "customer_id": "C10",
+      "customer_name": "Sanjay Patil",
+      "appliance": "ac",
+      "source": "confirm",
+      "reason": "Customer confirmed; booked 13:00 with Ravi Kumar."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T2",
+      "technician_name": "Imran Sheikh",
+      "slot": "09:00",
+      "customer_id": "W01",
+      "customer_name": "Divya Iyer",
+      "appliance": "washing_machine",
+      "source": "waitlist",
+      "reason": "Waitlist customer filled freed 09:00 slot with Imran Sheikh (skill match)."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T2",
+      "technician_name": "Imran Sheikh",
+      "slot": "11:00",
+      "customer_id": "W03",
+      "customer_name": "Kavita Sharma",
+      "appliance": "geyser",
+      "source": "waitlist",
+      "reason": "Waitlist customer filled freed 11:00 slot with Imran Sheikh (skill match)."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T2",
+      "technician_name": "Imran Sheikh",
+      "slot": "13:00",
+      "customer_id": "C05",
+      "customer_name": "Sunita Devi",
+      "appliance": "geyser",
+      "source": "urgent_reserved",
+      "reason": "Urgent problem reported; slot reserved, human to prioritise."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T2",
+      "technician_name": "Imran Sheikh",
+      "slot": "15:00",
+      "customer_id": "C04",
+      "customer_name": "Karan Malhotra",
+      "appliance": "washing_machine",
+      "source": "reschedule",
+      "reason": "Customer rescheduled; booked 15:00 with Imran Sheikh."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T2",
+      "technician_name": "Imran Sheikh",
+      "slot": "17:00",
+      "customer_id": "C09",
+      "customer_name": "Meera Joshi",
+      "appliance": "microwave",
+      "source": "urgent_reserved",
+      "reason": "Urgent problem reported; slot reserved, human to prioritise."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T3",
+      "technician_name": "Deepak Singh",
+      "slot": "09:00",
+      "customer_id": "W02",
+      "customer_name": "Manoj Kumar",
+      "appliance": "ac",
+      "source": "waitlist",
+      "reason": "Waitlist customer filled freed 09:00 slot with Deepak Singh (skill match)."
+    },
+    {
+      "visit_date": "2026-12-27",
+      "technician_id": "T3",
+      "technician_name": "Deepak Singh",
+      "slot": "13:00",
+      "customer_id": "C08",
+      "customer_name": "Arjun Singh",
+      "appliance": "fridge",
+      "source": "confirm",
+      "reason": "Customer confirmed; booked 13:00 with Deepak Singh."
+    }
+  ],
+  "waitlist_remaining": [
+    {
+      "id": "W04",
+      "name": "Rahul Verma",
+      "phone": "+91-9000000104",
+      "appliance": "fridge",
+      "problem": "compressor noise",
+      "preferred_slot": "13:00",
+      "landmark": "near college gate",
+      "reason": "No freed slot matched skill/preference; stays on waiting list."
+    }
+  ]
+}

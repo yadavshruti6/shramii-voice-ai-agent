@@ -1,0 +1,9 @@
+# The demo and tests need NO third-party packages (Python 3.10+ stdlib only).
+# Optional production dependencies — real LangGraph / LangChain / LangSmith,
+# PostgreSQL and MongoDB drivers (see app/langgraph_adapter.py and app/db.py):
+# langgraph>=0.2
+# langchain-core>=0.3
+# langchain-openai>=0.2
+# langsmith>=0.1
+# psycopg[binary]>=3.1
+# pymongo>=4.6

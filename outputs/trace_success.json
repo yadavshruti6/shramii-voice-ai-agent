@@ -1,0 +1,81 @@
+{
+  "id": "19d1e4ef-f0aa-476c-bcac-8d139a8687e0",
+  "name": "visit-confirmation-C01",
+  "run_type": "chain",
+  "inputs": {
+    "customer_id": "C01",
+    "keypress": "1",
+    "free_text": "AC is not cooling at all. Address near City Mall, opposite the metro gate. 9 baje theek hai."
+  },
+  "outputs": {
+    "outcome": "confirm",
+    "details": {
+      "appliance": "ac",
+      "problem": "not cooling",
+      "landmark": "near City Mall",
+      "preferred_slot": "09:00",
+      "slot_confidence": "high",
+      "urgency": "normal",
+      "sentiment": "positive",
+      "intent_override": null,
+      "question": null
+    },
+    "human_handoff": false
+  },
+  "error": null,
+  "start_time": "2026-12-26T16:18:09.889015+00:00",
+  "end_time": "2026-12-26T16:18:09.890117+00:00",
+  "latency_ms": 1.08,
+  "tags": [
+    "shramii",
+    "voice-ai",
+    "simulation"
+  ],
+  "child_runs": [
+    {
+      "id": "85ef1d3b-9a13-4749-9697-d846bff5336a",
+      "name": "calling_agent",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C01"
+      },
+      "outputs": {
+        "route": null,
+        "human_handoff": false
+      },
+      "error": null,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "8bdf8fa1-c6e2-4d94-a4fa-97479dcc3b8d",
+      "name": "detail_agent",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C01"
+      },
+      "outputs": {
+        "route": null,
+        "human_handoff": false
+      },
+      "error": null,
+      "latency_ms": 0.99
+    },
+    {
+      "id": "f8e64f8d-1815-44e3-9e6f-25da1026a722",
+      "name": "decision_agent",
+      "run_type": "chain",
+      "inputs": {
+        "customer_id": "C01"
+      },
+      "outputs": {
+        "route": "confirm",
+        "human_handoff": false
+      },
+      "error": null,
+      "latency_ms": 0.01
+    }
+  ],
+  "metadata": {
+    "source": "local TraceRecorder (LangSmith-style shape, not a LangSmith cloud trace)"
+  }
+}

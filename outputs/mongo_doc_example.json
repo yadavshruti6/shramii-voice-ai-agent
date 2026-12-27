@@ -1,0 +1,47 @@
+{
+  "_id": "call-C01-2026-12-27",
+  "customer_id": "C01",
+  "visit_date": "2026-12-27",
+  "transcript": [
+    {
+      "speaker": "agent",
+      "text": "Hello, this is Shramii home services. Your appliance repair visit is scheduled for tomorrow. Press 1 to confirm, 2 to cancel, or 3 to reschedule."
+    },
+    {
+      "speaker": "customer",
+      "text": "[keypress=1] AC is not cooling at all. Address near City Mall, opposite the metro gate. 9 baje theek hai."
+    },
+    {
+      "speaker": "agent",
+      "text": "Thank you, your visit is confirmed for tomorrow. Dhanyavaad, aapki visit kal ke liye confirm ho gayi hai."
+    }
+  ],
+  "extracted": {
+    "appliance": "ac",
+    "problem": "not cooling",
+    "landmark": "near City Mall",
+    "preferred_slot": "09:00",
+    "slot_confidence": "high",
+    "urgency": "normal",
+    "sentiment": "positive",
+    "intent_override": null,
+    "question": null
+  },
+  "rag": null,
+  "decision": {
+    "call_outcome": "confirm",
+    "booked": {
+      "visit_date": "2026-12-27",
+      "technician_id": "T1",
+      "technician_name": "Ravi Kumar",
+      "slot": "09:00",
+      "customer_id": "C01",
+      "customer_name": "Asha Verma",
+      "appliance": "ac",
+      "source": "confirm",
+      "reason": "Customer confirmed; booked 09:00 with Ravi Kumar."
+    },
+    "human_handoff": false,
+    "reason": "Customer confirmed; booked 09:00 with Ravi Kumar."
+  }
+}
